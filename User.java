@@ -1,0 +1,30 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class User {
+    private int id;
+    private String name;
+    private List<Order> orders;
+
+    public User(int id, String name) {
+        this.id = id;
+        this.name = name;
+        this.orders = new ArrayList<>();
+    }
+
+    public void addOrder(Order order) {
+        orders.add(order);
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public List<Order> getOrders() {
+        return orders;
+    }
+}
